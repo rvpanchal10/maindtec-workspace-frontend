@@ -1,6 +1,6 @@
 # MAindTec - Project Workspace 🚀
 
-This workspace allows users to view a list of projects, chat with project files, and manage their user profile.
+This workspace allows users to view a list of projects, chat with projects or files, and manage their user profile.
 
 ## Getting Started 🏁
 
