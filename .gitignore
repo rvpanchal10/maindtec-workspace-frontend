@@ -1,0 +1,41 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Next.js
+/.next/
+/out/
+
+# TypeScript
+tsconfig.tsbuildinfo
+
+# Local Environment Variables
+# Exclude all .env files except for .env.example
+.env.*.local
+.env.local
+.env.development
+.env.production
+.env
+
+# Testing (Cypress)
+/cypress/screenshots
+/cypress/videos
+/cypress/downloads
+cypress.env.json
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Misc Logs
+*.log
+npm-debug.log*
+yarn-error.log
+yarn-debug.log
+
+# Editor directories
+.vscode
+.idea
